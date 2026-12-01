@@ -22,9 +22,10 @@
 </div>
 
 ## Kalp Shah
-**Manual QA Tester | Web & WordPress Testing**
+**Manual QA Tester**  
+Functional Testing | Web & WordPress QA | E-commerce Testing
 
-Manual QA Tester experienced in WordPress and e-commerce website functional testing, responsive/UI checks, bug reproduction and verification, supported by 4+ years of previous IT support experience.
+Manual QA Tester with hands-on experience in functional, regression, responsive and cross-browser testing of WordPress and e-commerce websites. Skilled in test case execution, defect reporting, UI validation and fix verification, backed by 4+ years of IT support experience in troubleshooting and technical documentation.
 
 My focus is understanding expected website behaviour, validating real user journeys across screen sizes, finding gaps between expected and actual results, and providing developers with clear, reproducible evidence.
 
@@ -42,17 +43,17 @@ My focus is understanding expected website behaviour, validating real user journ
 
 ## Professional Experience
 
-### QA Tester — NXS Infotech
+### QA Tester — NXS Infotech Pvt. Ltd.
 **May 2026 – November 2026 | Manual Web & WordPress QA**
 
-- Performed functional and UI checks across WordPress client websites, including navigation, forms, registration/login, product pages, cart, checkout, content and responsive layouts.
+- Performed functional and UI checks across WordPress client websites, including navigation, forms, registration/login, product pages, cart, checkout, promotional coupon functionality, content and responsive layouts.
 - Reviewed basic on-page SEO elements such as page titles, meta descriptions, heading structure and image alt text.
 - Captured screenshots and screen recordings using ShareX to provide clear defect evidence.
 - Documented issues in Excel and Google Sheets with reproduction steps, expected and actual results, severity, priority and proof links.
 - Tracked defects in ClickUp, shared updates with developers through Slack, and retested fixes.
 - Performed focused regression checks on related website areas after changes.
 
-### Computer Engineer / IT Support — J. B. And Brothers
+### Computer Engineer (IT Support) — J. B. And Brothers Pvt. Ltd.
 **June 2020 – January 2025**
 
 - Supported 100+ employees with software, hardware and network troubleshooting, workstation and application validation, issue documentation and support.
@@ -61,13 +62,15 @@ My focus is understanding expected website behaviour, validating real user journ
 
 ## Selected QA Projects
 
-### [SauceDemo — Manual Testing Project](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website)
+### [SauceDemo | E-commerce Website Testing](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website)
 A structured manual testing project covering login, product selection, cart operations and checkout workflows.
 
 **Documented project work:** 47 scenarios · 62+ test cases · 282 execution records · 7 documented defects
 
-### [MakeMyTrip — Testing Assessment](https://github.com/kalpshahtester/MakeMyTrip-Testing-Assessment)
-A practice assessment covering login, flight search, hotel search, expected and negative conditions, UI checks and structured bug reporting.
+Prepared a test plan, Requirements Traceability Matrix (RTM), defect reports and test summary report.
+
+### [MakeMyTrip | Travel Website Testing](https://github.com/kalpshahtester/MakeMyTrip-Testing-Assessment)
+An independent practice assessment validating user registration, login, flight booking and hotel booking functionalities. Performed functional, UI, negative and basic security testing to assess input validation and usability.
 
 ### [QA Portfolio Website](https://kalpshahtester.github.io/)
 A recruiter-focused portfolio presenting professional experience, manual testing projects, QA documentation and contact information.
@@ -91,7 +94,7 @@ A recruiter-focused portfolio presenting professional experience, manual testing
 </div>
 
 
-Functional, regression, retesting, smoke, sanity, exploratory, UI, responsive, cross-browser, positive/negative testing, boundary value analysis, equivalence partitioning, SDLC, STLC, test scenarios, test cases, RTM and defect lifecycle.
+Functional, regression, retesting, smoke, sanity, exploratory, UI, responsive, cross-browser, positive/negative testing, boundary value analysis, equivalence partitioning, SDLC, STLC, test scenarios, test cases, test plans, Requirements Traceability Matrix (RTM) and defect lifecycle.
 
 ## Tools & Working Knowledge
 
@@ -122,7 +125,7 @@ I aim to make every defect report actionable: clear steps to reproduce, expected
 
 ## Education & Training
 
-- **Diploma in Information Technology** — Dr. S. & S. S. Ghandhy College of Engineering & Technology
+- **Diploma in Information Technology** — Dr. S. & S.S. Gandhi College of Engineering & Technology, Surat
 - **[Manual & Automation Tester — TOPS Technologies](https://kalpshahtester.github.io/TOPS_Certificate_Kalp_Shah.pdf)** | Issued 25 March 2026 · [View PDF](https://github.com/kalpshahtester/kalpshahtester.github.io/blob/main/TOPS_Certificate_Kalp_Shah.pdf)
 - **[Test Engineer — Product Development, Grade A — Skill India / NSDC](https://kalpshahtester.github.io/NSDC_Certificate_Kalp_Shah.pdf)** | Issued 27 March 2026 · [View PDF](https://github.com/kalpshahtester/kalpshahtester.github.io/blob/main/NSDC_Certificate_Kalp_Shah.pdf)
 
