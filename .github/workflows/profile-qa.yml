@@ -45,25 +45,31 @@ jobs:
             test -f "$file" || { echo "Missing: $file"; exit 1; }
           done
 
-      - name: Validate README sections and assets
+      - name: Validate recruiter-facing README and referenced assets
         shell: bash
         run: |
           set -euo pipefail
-          grep -q "MANUAL QA ENGINEER" README.md
-          grep -q "WEB TESTING · WORDPRESS QA · BUG REPORTING · REGRESSION · RELEASE VERIFICATION" README.md
-          grep -q "TEST" README.md
-          grep -q "FIND" README.md
-          grep -q "REPORT" README.md
-          grep -q "RETEST" README.md
-          grep -q "VERIFY" README.md
-          grep -q "SELECTED QA CASE STUDIES" README.md
-          grep -q "HOW I TEST" README.md
-          grep -q "LET'S CONNECT" README.md
-          grep -q "assets/qa-release-control.svg" README.md
-          grep -q "assets/qa-release-control-mobile.svg" README.md
-          grep -q "assets/hero/kalp-qa-release-animation.gif" README.md
-          grep -q "assets/process/qa-process.svg" README.md
-          grep -q "assets/process/qa-process-mobile.svg" README.md
+          required_sections=(
+            "Professional Summary"
+            "Manual QA Focus"
+            "Professional Experience"
+            "Selected QA Projects"
+            "Testing Skills"
+            "Testing Approach"
+            "Career Interests"
+          )
+          for section in "${required_sections[@]}"; do
+            grep -Fq "$section" README.md || { echo "Missing README section: $section"; exit 1; }
+          done
+          grep -Fq "Manual QA Tester" README.md
+          grep -Fq "https://kalpshahtester.github.io/" README.md
+          grep -Fq "Manual-Testing-Project-saucedemo-website" README.md
+          grep -Fq "MakeMyTrip-Testing-Assessment" README.md
+          grep -Fq "Kalp%20Shah%20Profile%20Photo.png" README.md
+          for asset in assets/qa-release-control.svg assets/qa-evidence.svg assets/responsive-matrix.svg assets/testing-stack.svg assets/process/qa-process.svg; do
+            test -f "$asset" || { echo "Missing README visual: $asset"; exit 1; }
+            grep -Fq "$asset" README.md || { echo "README does not reference visual: $asset"; exit 1; }
+          done
 
       - name: Validate SVG/XML
         shell: bash
