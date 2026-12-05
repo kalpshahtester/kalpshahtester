@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <a href="https://kalpshahtester.github.io/"><img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester.github.io/main/Kalp%20Shah%20Profile%20Photo.png?v=519d48b9" alt="Kalp Shah, Manual QA Tester" width="220"></a>
+  <a href="https://kalpshahtester.github.io/"><img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester.github.io/f99778286a6a20b9659a7bbfe3a4fbda553d3960/Kalp%20Shah%20Profile%20Photo.png" alt="Kalp Shah, Manual QA Tester" width="220"></a>
 
   <h1>Kalp Shah</h1>
   <p><strong>Manual QA Tester · Functional Testing · Web &amp; WordPress QA</strong></p>
