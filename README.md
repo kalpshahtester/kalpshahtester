@@ -21,6 +21,8 @@
   <img src="https://img.shields.io/badge/APPROACH-EVIDENCE_DRIVEN-8957E5?style=flat-square" alt="Evidence driven testing">
 </div>
 
+<p align="center"><img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/main/assets/Kalp_Shah_Professional_Profile.webp" alt="Kalp Shah, Manual QA Tester" width="260"></p>
+
 ## Kalp Shah
 **Manual QA Tester**  
 Functional Testing | Web & WordPress QA | E-commerce Testing
