@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/9946679eec2b7832b65478ed8bd58b8e5b0456a6/assets/qa-release-control.svg" alt="Kalp Shah, Manual QA Tester — coverage planning, defect reporting, retesting and verification" width="100%">
+  <img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/main/assets/qa-release-control.svg" alt="Kalp Shah, Manual QA Tester — coverage planning, defect reporting, retesting and verification" width="100%">
 
   <p>
     <a href="https://kalpshahtester.github.io/"><strong>PORTFOLIO</strong></a>
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/APPROACH-EVIDENCE_DRIVEN-8957E5?style=flat-square" alt="Evidence driven testing">
 </div>
 
-<p align="center"><img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/main/assets/Kalp_Shah_Professional_Profile.webp" alt="Kalp Shah, Manual QA Tester" width="260"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester.github.io/main/Kalp%20Shah%20Profile%20Photo.png" alt="Kalp Shah, Manual QA Tester" width="240"></p>
 
 ## Kalp Shah
 **Manual QA Tester**  
