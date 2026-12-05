@@ -4,7 +4,12 @@
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/main/assets/qa-release-control.svg" alt="Kalp Shah, Manual QA Tester — coverage planning, defect reporting, retesting and verification" width="100%">
+  <a href="https://kalpshahtester.github.io/"><img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester.github.io/main/Kalp%20Shah%20Profile%20Photo.png?v=519d48b9" alt="Kalp Shah, Manual QA Tester" width="220"></a>
+
+  <h1>Kalp Shah</h1>
+  <p><strong>Manual QA Tester · Functional Testing · Web &amp; WordPress QA</strong></p>
+  <p>Open to Manual QA opportunities in Ahmedabad, Gujarat.</p>
+  <img src="assets/qa-release-control.svg" alt="Kalp Shah, Manual QA Tester — coverage planning, defect reporting, retesting and verification" width="100%">
 
   <p>
     <a href="https://kalpshahtester.github.io/"><strong>PORTFOLIO</strong></a>
@@ -16,16 +21,12 @@
     <a href="mailto:manualtesterkalpshah@gmail.com"><strong>EMAIL</strong></a>
   </p>
 
-  <img src="https://img.shields.io/badge/ROLE-MANUAL_QA_TESTER-1F6FEB?style=flat-square" alt="Manual QA Tester">
-  <img src="https://img.shields.io/badge/FOCUS-WEB_&_WORDPRESS_QA-238636?style=flat-square" alt="Web and WordPress QA">
-  <img src="https://img.shields.io/badge/APPROACH-EVIDENCE_DRIVEN-8957E5?style=flat-square" alt="Evidence driven testing">
+  <img src="assets/badges/manual-qa.svg" alt="Manual QA — hands-on" height="28">
+  <img src="assets/badges/functional-testing.svg" alt="Functional testing — core skill" height="28">
 </div>
 
-<p align="center"><img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester.github.io/main/Kalp%20Shah%20Profile%20Photo.png" alt="Kalp Shah, Manual QA Tester" width="240"></p>
-
-## Kalp Shah
-**Manual QA Tester**  
-Functional Testing | Web & WordPress QA | E-commerce Testing
+## Professional Summary
+**Functional Testing | Web & WordPress QA | E-commerce Testing**
 
 Manual QA Tester with hands-on experience in functional, regression, responsive and cross-browser testing of WordPress and e-commerce websites. Skilled in test case execution, defect reporting, UI validation and fix verification, backed by 4+ years of IT support experience in troubleshooting and technical documentation.
 
@@ -78,7 +79,7 @@ An independent practice assessment validating user registration, login, flight b
 A recruiter-focused portfolio presenting professional experience, manual testing projects, QA documentation and contact information.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/main/assets/qa-evidence.svg" alt="SauceDemo practice project: 47 scenarios, 62+ test cases, 282 execution records, 7 documented defects" width="100%">
+  <img src="assets/qa-evidence.svg" alt="SauceDemo practice project: 47 scenarios, 62+ test cases, 282 execution records, 7 documented defects" width="100%">
 </div>
 
 *SauceDemo and MakeMyTrip are portfolio/practice projects. They are not represented as production client engagements. The figures above apply only to the SauceDemo project.*
@@ -86,13 +87,13 @@ A recruiter-focused portfolio presenting professional experience, manual testing
 ## Visual QA Coverage
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/main/assets/qa-command-center.svg" alt="Functional, UI, responsive, WordPress, SEO and regression QA coverage" width="100%">
+  <img src="assets/qa-command-center.svg" alt="Functional, UI, responsive, WordPress, SEO and regression QA coverage" width="100%">
 </div>
 
 ## Testing Skills
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/main/assets/responsive-matrix.svg" alt="Responsive website QA across desktop, tablet and mobile layouts" width="100%">
+  <img src="assets/responsive-matrix.svg" alt="Responsive website QA across desktop, tablet and mobile layouts" width="100%">
 </div>
 
 
@@ -101,7 +102,7 @@ Functional, regression, retesting, smoke, sanity, exploratory, UI, responsive, c
 ## Tools & Working Knowledge
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/main/assets/testing-stack.svg" alt="Manual testing toolkit covering browser inspection, quality checks, defect evidence and collaboration" width="100%">
+  <img src="assets/testing-stack.svg" alt="Manual testing toolkit covering browser inspection, quality checks, defect evidence and collaboration" width="100%">
 </div>
 
 
@@ -118,7 +119,7 @@ Functional, regression, retesting, smoke, sanity, exploratory, UI, responsive, c
 ## Testing Approach
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester/main/assets/process/qa-process.svg" alt="Manual QA process from test planning and execution through defect reporting, retesting and verification" width="100%">
+  <img src="assets/process/qa-process.svg" alt="Manual QA process from test planning and execution through defect reporting, retesting and verification" width="100%">
 </p>
 
 **Understand requirements → Plan coverage → Design test cases → Execute → Capture evidence → Report defects → Retest → Regression → Verify**
@@ -133,7 +134,7 @@ I aim to make every defect report actionable: clear steps to reproduce, expected
 
 ## Career Interests
 
-Open to opportunities in **Manual Software Testing, Manual QA, Web QA, Website Quality Assurance and WordPress QA**, for **Ahmedabad on-site or remote / work-from-home roles only**.
+Open to opportunities in **Manual Software Testing, Manual QA, Web QA, Website Quality Assurance and WordPress QA**, in **Ahmedabad, Gujarat**.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/kalp-shah-software-tester/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
