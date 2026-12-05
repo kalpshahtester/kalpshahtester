@@ -75,6 +75,9 @@ Prepared a test plan, Requirements Traceability Matrix (RTM), defect reports and
 ### [MakeMyTrip | Travel Website Testing](https://github.com/kalpshahtester/MakeMyTrip-Testing-Assessment)
 An independent practice assessment validating user registration, login, flight booking and hotel booking functionalities. Performed functional, UI, negative and basic security testing to assess input validation and usability.
 
+### [OrangeHRM | Manual Testing Coursework](https://github.com/kalpshahtester/Module-3)
+A training-only QA documentation collection containing a test plan, high-level requirements, scenarios, test cases, an RTM, a defect log and a test summary. This is coursework, not professional client work.
+
 ### [QA Portfolio Website](https://kalpshahtester.github.io/)
 A recruiter-focused portfolio presenting professional experience, manual testing projects, QA documentation and contact information.
 
