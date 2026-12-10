@@ -65,8 +65,8 @@ jobs:
           grep -Fq "https://kalpshahtester.github.io/" README.md
           grep -Fq "Manual-Testing-Project-saucedemo-website" README.md
           grep -Fq "MakeMyTrip-Testing-Assessment" README.md
-          grep -Fq "Kalp%20Shah%20Profile%20Photo.png" README.md
-          for asset in assets/qa-release-control.svg assets/qa-evidence.svg assets/responsive-matrix.svg assets/testing-stack.svg assets/process/qa-process.svg; do
+          grep -Fq "Kalp%20Shah%20Manual%20Tester%20Resume.pdf" README.md
+          for asset in assets/profile-editorial-dark.svg assets/profile-editorial-light.svg; do
             test -f "$asset" || { echo "Missing README visual: $asset"; exit 1; }
             grep -Fq "$asset" README.md || { echo "README does not reference visual: $asset"; exit 1; }
           done
@@ -100,6 +100,8 @@ jobs:
             "https://github.com/kalpshahtester"
             "https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website"
             "https://github.com/kalpshahtester/MakeMyTrip-Testing-Assessment"
+            "https://github.com/kalpshahtester/Module-3"
+            "https://github.com/kalpshahtester/QA-Training-and-Certifications"
           )
           for url in "${urls[@]}"; do
             echo "Checking $url"

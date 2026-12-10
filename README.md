@@ -1,151 +1,105 @@
-<!--
-  Kalp Shah | GitHub Profile README
-  Focus: Manual Software Testing, Web QA and WordPress QA
--->
+<!-- Kalp Shah | Manual QA portfolio. Original evidence linked below. -->
 
 <div align="center">
-  <a href="https://kalpshahtester.github.io/"><img src="https://raw.githubusercontent.com/kalpshahtester/kalpshahtester.github.io/main/Kalp%20Shah%20Profile%20Photo.png?v=c7785cd" alt="Kalp Shah, Manual QA Tester" width="220"></a>
 
-  <h1>Kalp Shah</h1>
-  <p><strong>Manual QA Tester · Functional Testing · Web &amp; WordPress QA</strong></p>
-  <p>Open to Manual QA opportunities in Ahmedabad, Gujarat, or remote / work-from-home roles.</p>
-  <img src="assets/qa-release-control.svg" alt="Kalp Shah, Manual QA Tester — coverage planning, defect reporting, retesting and verification" width="100%">
+# Kalp Shah
 
-  <p>
-    <a href="https://kalpshahtester.github.io/"><strong>PORTFOLIO</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/kalp-shah-software-tester/"><strong>LINKEDIN</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/kalpshahtester/kalpshahtester.github.io/raw/refs/heads/main/Kalp%20Shah%20Manual%20Tester%20Resume.pdf"><strong>RESUME</strong></a>
-    &nbsp;·&nbsp;
-    <a href="mailto:manualtesterkalpshah@gmail.com"><strong>EMAIL</strong></a>
-  </p>
+**Manual QA Tester | Functional Testing | Web & WordPress QA | E-commerce Testing**
 
-  <img src="assets/badges/manual-qa.svg" alt="Manual QA — hands-on" height="28">
-  <img src="assets/badges/functional-testing.svg" alt="Functional testing — core skill" height="28">
+Open to full-time roles in Surat, Ahmedabad and remote.
+
+<a href="https://kalpshahtester.github.io/"><img alt="Explore portfolio" src="https://img.shields.io/badge/PORTFOLIO-24292f?style=for-the-badge"></a>
+<a href="https://github.com/kalpshahtester/kalpshahtester.github.io/raw/refs/heads/main/Kalp%20Shah%20Manual%20Tester%20Resume.pdf"><img alt="Download resume PDF" src="https://img.shields.io/badge/RESUME-0969da?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/kalp-shah-software-tester/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:manualtesterkalpshah@gmail.com"><img alt="Contact by email" src="https://img.shields.io/badge/EMAIL-24292f?style=for-the-badge"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-editorial-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-editorial-light.svg">
+  <img src="assets/profile-editorial-light.svg" alt="Find the edge. Protect the experience. QA workflow: plan, report, retest, verify." width="100%">
+</picture>
+
 </div>
 
 ## Professional Summary
-**Functional Testing | Web & WordPress QA | E-commerce Testing**
 
-Manual QA Tester with hands-on experience in functional, regression, responsive and cross-browser testing of WordPress and e-commerce websites. Skilled in test case execution, defect reporting, UI validation and fix verification, backed by 4+ years of IT support experience in troubleshooting and technical documentation.
+I test websites from a user's perspective and turn unexpected behaviour into clear, reproducible defects. My experience includes approximately six months of professional Manual QA at NXS Infotech and 4+ years in IT support, with a focus on functional testing, WordPress and e-commerce workflows.
 
-My focus is understanding expected website behaviour, validating real user journeys across screen sizes, finding gaps between expected and actual results, and providing developers with clear, reproducible evidence.
-
-## Manual QA Focus
-
-| Area | Testing coverage |
-|---|---|
-| **Functional testing** | User journeys, forms, navigation, input validation, positive and negative scenarios |
-| **UI and usability testing** | Layout, alignment, content presentation, interactive elements and consistency |
-| **Responsive testing** | Mobile, tablet, laptop and desktop layouts and behaviour |
-| **WordPress website QA** | Pages, menus, links, media, forms, content and common website components |
-| **Basic on-page SEO checks** | Page titles, meta descriptions, heading hierarchy, image alt text and link health |
-| **Retesting and regression** | Fixed-defect verification and checks of related areas |
-| **Test documentation** | Test scenarios, test cases, execution records, RTM, defect reports and test summaries |
-
-## Professional Experience
-
-### QA Tester — NXS Infotech Pvt. Ltd.
-**May 2026 – November 2026 | Manual Web & WordPress QA**
-
-- Performed functional and UI checks across WordPress client websites, including navigation, forms, registration/login, product pages, cart, checkout, promotional coupon functionality, content and responsive layouts.
-- Reviewed basic on-page SEO elements such as page titles, meta descriptions, heading structure and image alt text.
-- Captured screenshots and screen recordings using ShareX to provide clear defect evidence.
-- Documented issues in Excel and Google Sheets with reproduction steps, expected and actual results, severity, priority and proof links.
-- Tracked defects in ClickUp, shared updates with developers through Slack, and retested fixes.
-- Performed focused regression checks on related website areas after changes.
-
-### Computer Engineer (IT Support) — J. B. And Brothers Pvt. Ltd.
-**June 2020 – January 2025**
-
-- Supported 100+ employees with software, hardware and network troubleshooting, workstation and application validation, issue documentation and support.
-- Investigated hardware and software issues, assisted with troubleshooting, and communicated practical resolutions.
-- Built a strong foundation in problem analysis, prioritisation, documentation and user support.
+**What I bring:** structured test design, practical troubleshooting, actionable defect evidence and careful fix verification.
 
 ## Selected QA Projects
 
-### [SauceDemo | E-commerce Website Testing](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website)
-A structured manual testing project covering login, product selection, cart operations and checkout workflows.
+### 01 / [SauceDemo — Manual E-commerce Testing](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website)
 
-**Documented project work:** 47 scenarios · 62+ test cases · 282 execution records · 7 documented defects
+Independent practice project covering login, product browsing, cart, checkout and negative scenarios.
 
-Prepared a test plan, Requirements Traceability Matrix (RTM), defect reports and test summary report.
+| Scenarios | Test cases | Execution records | Findings |
+|:---:|:---:|:---:|:---:|
+| **47** | **62+** | **282** | **7** |
 
-### [MakeMyTrip | Travel Website Testing](https://github.com/kalpshahtester/MakeMyTrip-Testing-Assessment)
-An independent practice assessment validating user registration, login, flight booking and hotel booking functionalities. Performed functional, UI, negative and basic security testing to assess input validation and usability.
+**Inspect the actual evidence:** [Test plan](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website/blob/main/01_Test_Plan/TEST%20PLAN%20%E2%80%93%20SAUCEDEMO%20WEBSITE.docx) · [Test cases](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website/blob/main/04_Test_Cases/TEST%20CASE%20%E2%80%93%20SAUCEDEMO%20WEBSITE.xlsx) · [Execution results](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website/blob/main/05_Execution_Results/TEST%20SUMMARY%20REPORT%20-%20SAUCEDEMO%20WEBSITE.xlsx) · [Bug report](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website/blob/main/06_Bug_Report/Bug%20Report%20-%20SAUCEDEMO%20WEBSITE.xlsx) · [RTM](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website/blob/main/07_RTM/RTM%20-%20SAUDEMO%20WEBSITE.xlsx) · [Final summary](https://github.com/kalpshahtester/Manual-Testing-Project-saucedemo-website/blob/main/08_Final_Summary/TEST%20SUMMARY%20REPORT%20-%20SAUCEDEMO%20WEBSITE.docx)
 
-### [OrangeHRM | Manual Testing Coursework](https://github.com/kalpshahtester/Module-3)
-A training-only QA documentation collection containing a test plan, high-level requirements, scenarios, test cases, an RTM, a defect log and a test summary. This is coursework, not professional client work.
+<sub>Figures are from the practice-project documentation, not production coverage. Execution records span six demo accounts; some findings may be intentionally seeded training behaviours.</sub>
 
-### [QA Portfolio Website](https://kalpshahtester.github.io/)
-A recruiter-focused portfolio presenting professional experience, manual testing projects, QA documentation and contact information.
+### 02 / [MakeMyTrip — Travel Website Testing](https://github.com/kalpshahtester/MakeMyTrip-Testing-Assessment)
 
-<div align="center">
-  <img src="assets/qa-evidence.svg" alt="SauceDemo practice project: 47 scenarios, 62+ test cases, 282 execution records, 7 documented defects" width="100%">
-</div>
+Independent practice assessment of registration, login, travel search and booking flows, input validation and usability. [View test documentation](https://github.com/kalpshahtester/MakeMyTrip-Testing-Assessment/tree/main/Test_Documentation).
 
-*SauceDemo and MakeMyTrip are portfolio/practice projects. They are not represented as production client engagements. The figures above apply only to the SauceDemo project.*
+### 03 / [OrangeHRM — Manual Testing Coursework](https://github.com/kalpshahtester/Module-3)
 
-## Visual QA Coverage
+Training project with a test plan, requirements, scenarios, test cases, RTM, defect log and summary report.
 
-<div align="center">
-  <img src="assets/qa-command-center.svg" alt="Functional, UI, responsive, WordPress, SEO and regression QA coverage" width="100%">
-</div>
+### 04 / [QA Portfolio Website](https://kalpshahtester.github.io/)
 
-## Testing Skills
+Professional background, case studies, certifications and contact information.
 
-<div align="center">
-  <img src="assets/responsive-matrix.svg" alt="Responsive website QA across desktop, tablet and mobile layouts" width="100%">
-</div>
+## Professional Experience
 
+**QA Tester — NXS Infotech Pvt. Ltd.**  
+May 2026 – November 2026 · Manual Web & WordPress QA
 
-Functional, regression, retesting, smoke, sanity, exploratory, UI, responsive, cross-browser, positive/negative testing, boundary value analysis, equivalence partitioning, SDLC, STLC, test scenarios, test cases, test plans, Requirements Traceability Matrix (RTM) and defect lifecycle.
+- Tested WordPress and e-commerce user journeys: forms, login, navigation, product pages, carts, checkout and promotional coupons.
+- Validated responsive layouts, cross-browser behaviour, UI consistency and basic on-page SEO.
+- Documented defects with reproduction steps, expected and actual results, severity, priority and screenshot or video evidence.
+- Tracked issues using ClickUp and collaborated with developers through Slack; retested fixes and performed targeted regression checks.
 
-## Tools & Working Knowledge
+**Computer Engineer (IT Support) — J. B. And Brothers Pvt. Ltd.**  
+June 2020 – January 2025
 
-<div align="center">
-  <img src="assets/testing-stack.svg" alt="Manual testing toolkit covering browser inspection, quality checks, defect evidence and collaboration" width="100%">
-</div>
+- Supported 100+ employees with hardware, software and network troubleshooting, workstation and application validation, and issue documentation.
+- Developed a practical foundation in problem isolation, prioritisation and user support.
 
+## Manual QA Focus & Testing Skills
 
-| Category | Tools |
-|---|---|
-| **Browsers** | Google Chrome, Mozilla Firefox, Microsoft Edge |
-| **Browser inspection** | Chrome DevTools |
-| **Test and defect tracking** | ClickUp, GitHub |
-| **Evidence capture** | ShareX |
-| **Test reporting** | Microsoft Excel, Google Sheets |
-| **Team communication** | Slack, Gmail |
-| **Website quality checks** | Lighthouse, browser-based SEO and content checks |
+| Testing area | Practical coverage |
+| --- | --- |
+| Functional & e-commerce | User flows, forms, authentication, carts, checkout, coupon rules |
+| Web & WordPress | Navigation, content, links, images, basic SEO and UI consistency |
+| Responsive & cross-browser | Mobile, tablet and desktop layouts; browser compatibility |
+| Test design | Positive/negative cases, boundary value analysis, equivalence partitioning |
+| Release validation | Smoke, sanity, exploratory, regression and retesting |
+| Documentation | Test scenarios, test cases, test plans, RTM, defect reports, test summaries |
+
+**Tools:** Chrome DevTools, Chrome, Firefox, Edge, Lighthouse, ClickUp, GitHub, ShareX, Excel, Google Sheets and Slack.
 
 ## Testing Approach
 
-<p align="center">
-  <img src="assets/process/qa-process.svg" alt="Manual QA process from test planning and execution through defect reporting, retesting and verification" width="100%">
-</p>
+**Understand requirements → Plan → Execute → Document defects → Retest → Regression → Verify**
 
-**Understand requirements → Plan coverage → Design test cases → Execute → Capture evidence → Report defects → Retest → Regression → Verify**
+A useful bug report describes the affected environment, steps to reproduce, expected and actual behaviour, severity, priority and supporting evidence. I focus on helping developers reproduce issues and confirming that fixes behave as expected.
 
-I aim to make every defect report actionable: clear steps to reproduce, expected and actual behaviour, supporting evidence, and enough context for a developer to investigate and verify the fix.
-
-## Education & Training
+## Education & Certifications
 
 - **Diploma in Information Technology** — Dr. S. & S.S. Gandhi College of Engineering & Technology, Surat
-- **[Manual & Automation Tester — TOPS Technologies](https://kalpshahtester.github.io/TOPS_Certificate_Kalp_Shah.pdf)** | Issued 25 March 2026 · [View PDF](https://github.com/kalpshahtester/kalpshahtester.github.io/blob/main/TOPS_Certificate_Kalp_Shah.pdf)
-- **[Test Engineer — Product Development, Grade A — Skill India / NSDC](https://kalpshahtester.github.io/NSDC_Certificate_Kalp_Shah.pdf)** | Issued 27 March 2026 · [View PDF](https://github.com/kalpshahtester/kalpshahtester.github.io/blob/main/NSDC_Certificate_Kalp_Shah.pdf)
+- **Manual & Automation Tester — TOPS Technologies**, 25 March 2026 · [Certificate PDF](https://github.com/kalpshahtester/QA-Training-and-Certifications/blob/main/TOPS_Certificate_Kalp_Shah.pdf)
+- **Test Engineer — Product Development, Grade A — Skill India / NSDC**, 27 March 2026 · [Certificate PDF](https://github.com/kalpshahtester/QA-Training-and-Certifications/blob/main/NSDC_Certificate_Kalp_Shah.pdf)
+
+[View certification repository](https://github.com/kalpshahtester/QA-Training-and-Certifications)
 
 ## Career Interests
 
-Open to opportunities in **Manual Software Testing, Manual QA, Web QA, Website Quality Assurance and WordPress QA**, in **Ahmedabad, Gujarat**.
+Seeking full-time Manual QA / Software Tester opportunities in Surat, Ahmedabad or remote, especially in web, WordPress and e-commerce testing.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/kalp-shah-software-tester/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-  <a href="https://kalpshahtester.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore-238636?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Explore portfolio"></a>
-  <a href="mailto:manualtesterkalpshah@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email"></a>
+**[Portfolio](https://kalpshahtester.github.io/) · [Resume PDF](https://github.com/kalpshahtester/kalpshahtester.github.io/raw/refs/heads/main/Kalp%20Shah%20Manual%20Tester%20Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/kalp-shah-software-tester/) · [Email](mailto:manualtesterkalpshah@gmail.com)**
 
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=kalpshahtester&style=flat-square&color=1F6FEB&label=PROFILE+VIEWS" alt="Profile views">
-
-  <p><strong>Clear evidence. Reliable fixes. Better web experiences.</strong></p>
-</div>
+<sub>Clear evidence. Reliable fixes. Better web experiences.</sub>
